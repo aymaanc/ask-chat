@@ -3,11 +3,11 @@
   "displayName": "Ask Chat",
   "version": "0.1.0",
   "author": {
-    "name": "aymq3",
-    "url": "https://github.com/aymq3"
+    "name": "aymaanc",
+    "url": "https://github.com/aymaanc"
   },
-  "homepage": "https://github.com/aymq3/ask-chat",
-  "repository": "https://github.com/aymq3/ask-chat",
+  "homepage": "https://github.com/aymaanc/ask-chat",
+  "repository": "https://github.com/aymaanc/ask-chat",
   "description": "Search and read your other Antigravity conversations, then hand off tasks using their context and files via /ask-chat.",
   "suggestedPrompts": [
     "/ask-chat find my other chat about the website animation and export an MP4 with these specs",
